@@ -1,0 +1,24 @@
+# Core scientific stack
+numpy
+pandas
+Pillow
+opencv-python
+scikit-image
+scikit-learn
+matplotlib
+seaborn
+tqdm
+
+# Deep learning
+# For CUDA-specific installation, follow https://pytorch.org/get-started/locally/
+torch
+torchvision
+
+# Notebook and experiment logging
+jupyterlab
+ipykernel
+tensorboard
+
+# Imported/installed by the original notebooks
+albumentations
+split-folders

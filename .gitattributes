@@ -1,0 +1,6 @@
+*.ipynb linguist-language=Jupyter Notebook
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tif binary
+*.tiff binary

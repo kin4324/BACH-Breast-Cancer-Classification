@@ -1,0 +1,32 @@
+# Reference only: the notebook currently defines its own Python config class.
+model:
+  architecture: efficientnet_b0
+  pretrained_weights: IMAGENET1K_V1
+  num_classes: 4
+  dropout_rate: 0.3
+
+data:
+  image_size: 384
+  use_macenko: true
+  normalization_mean: [0.485, 0.456, 0.406]
+  normalization_std: [0.229, 0.224, 0.225]
+
+cross_validation:
+  strategy: StratifiedKFold
+  n_splits: 5
+  shuffle: true
+  random_state: 42
+
+training:
+  batch_size: 8
+  epochs: 25
+  learning_rate: 0.00005
+  optimizer: Adam
+  loss: CrossEntropyLoss
+  patience: 8
+  declared_weight_decay: 0.0001
+  # Note: current notebook does not pass weight_decay to torch.optim.Adam.
+
+ensemble:
+  method: mean_softmax_probabilities
+  number_of_models: 5

@@ -1,0 +1,77 @@
+
+# ==========================================
+# Python
+# ==========================================
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================================
+# Jupyter
+# ==========================================
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ==========================================
+# Dataset (keep documentation files)
+# ==========================================
+data/**
+!data/README.md
+!data/.gitkeep
+
+archive.zip
+*.tif
+*.tiff
+*.svs
+
+# ==========================================
+# Model Weights and Checkpoints
+# ==========================================
+*.pth
+*.pt
+*.ckpt
+*.onnx
+checkpoints/
+models/
+
+# ==========================================
+# Experiment Outputs
+# ==========================================
+runs/
+logs/
+tensorboard/
+
+# Ignore figures by default, but keep result images
+results/figures/*
+!results/figures/README.md
+!results/figures/*.jpg
+!results/figures/*.png
+!results/figures/*.jpeg
+
+# Ignore metrics files, but keep documentation
+results/metrics/*
+!results/metrics/README.md
+
+# ==========================================
+# Local Secrets and Configurations
+# ==========================================
+.env
+.env.*
+!.env.example
+
+# ==========================================
+# IDE and Operating System
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

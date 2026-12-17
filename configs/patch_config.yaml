@@ -1,0 +1,30 @@
+# Reference only: the notebook currently defines its own Python config class.
+model:
+  architecture: efficientnet_b0
+  pretrained_weights: IMAGENET1K_V1
+  num_classes: 4
+  dropout_rate: 0.3
+
+data:
+  patch_size: 512
+  overlap: 0.5
+  use_macenko: true
+  early_normal_ratio: 0.12
+  informative_patch_thresholds:
+    mean_intensity: 0.9
+    intensity_variance: 0.005
+    canny_edge_ratio: 0.02
+  normalization_mean: [0.84263392, 0.6172471, 0.71754202]
+  normalization_std: [0.11667027, 0.18648461, 0.16371168]
+
+training:
+  batch_size: 16
+  epochs: 25
+  learning_rate: 0.00003
+  optimizer: Adam
+  loss: CrossEntropyLoss
+  num_workers: 2
+
+selection:
+  checkpoint_metric: validation_image_accuracy
+  checkpoint_name: best_patch_model.pth
