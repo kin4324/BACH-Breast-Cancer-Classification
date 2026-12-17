@@ -283,7 +283,7 @@ BACH-BREAST-CANCER-CLASSIFICATION/
 │       ├── prediction_distribution.jpg
 │       └── training_curves_patch.jpg
 │
-├── src/
+├── notebooks/
 │   ├── BACH_image_level_classification.ipynb
 │   └── BACH_patch_level_classification.ipynb
 │
